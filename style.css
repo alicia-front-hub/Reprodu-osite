@@ -1,0 +1,339 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+body {
+
+    margin: 0;
+    padding: 0;
+    color: #999999;
+}
+
+.pagina1{
+    display: flex;
+    text-align: center;
+}
+
+a {
+    text-decoration: none;
+    color: unset;
+}
+
+#barravertical {
+    display: sticky;
+    position: fixed;
+    top: 0;
+    width: 22%;
+    height: 100vh;
+    left: 0;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 0;
+    color: #999999;
+}
+
+#foto1 {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+#Louie-Smith {
+    color: black;
+    text-decoration: none;
+    font-size: 25px;
+    font-family: "Poppins", Arial, sans-serif;
+    padding-top: 10px;
+}
+
+#lista {
+    list-style: none;
+    padding: 0;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 16em;
+}
+
+.menu {
+    font-family: "Montserrat", Arial, sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    margin-bottom: 4px;
+    text-align: center;
+    width: 100px;
+    cursor: pointer;
+    color: black;
+}
+
+.menu:hover,
+.menu-pau {
+    text-decoration: underline;
+    text-underline-offset: 6px;       
+    text-decoration-thickness: 2px;   
+    text-decoration-color: black;
+    transition: 0.3s ease-out;
+    color: black;
+    font-size: 16px;
+    font-family: "Montserrat", Arial, sans-serif;
+    font-weight: 700;
+}
+
+.menu,
+.menu a,
+.menu a:visited{
+    color: black;
+}
+
+#newsletter{
+    color: black;
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+#email2 {
+    font-family: "Poppins", Arial, Sans-serif;
+    width: 224px;
+    font-size: 15px;
+    height: 52px;
+    text-decoration: rgb(117, 117, 117);
+    border: 1px solid rgb(202, 202, 155);
+    outline: 0;
+    background-color: white;
+    text-align: left;
+    padding-left: 10px;
+    position: relative;
+}
+
+#email3{
+    width: 17.03;
+    height: 17px;
+    position: absolute;
+    right: 12vh;
+    bottom: 5.8vh;
+    color: #999999;
+}
+
+#primeiraparte {
+    display: flex;
+    flex: 1;
+    flex-direction: row;
+    width: 78%;
+    margin-left: 22%;
+}
+
+
+#carrosel {
+    height: 963px;
+    object-fit: cover;
+}
+
+#segundaparte {
+    font-family: "Poppins", Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 50px;
+    position: relative;
+}
+
+#opacity {
+    font-size: 70px;
+    color: #ededed;
+    line-height: 1;
+    z-index: -1;
+    position: absolute;
+    top: 3.78em;
+    left: 0px;
+}
+
+#hello {
+    font-size: 24px;
+    font-weight: 400;
+    color: #bfbfbf;
+
+}
+
+.photographer {
+    color: #ccb78f;
+    font-size: 40px;
+    font-weight: 700;
+    padding-bottom: 20px;
+}
+
+.photographer span {
+    color: black;
+}
+
+#texto {
+    color: #999999;
+    padding-bottom: 24px;
+    font-family: 'Montserrat', Arial, sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+}
+
+#assinatura {
+    font-family: "Herr Von Muellerhoff", Arial, sans-serif;
+    font-size: 40px;
+    font-weight: 200;
+    color: black;
+}
+
+.icones {
+    display: flex;
+    flex-direction: row;
+    width: 50px;
+    height: 50px;
+    padding-left: 1.5em;
+    padding-top: 1.2em;
+    background-color: white;
+    gap: 2em;
+}
+
+.redes_sociais {
+    width: 24.16px;
+    height: 26px;
+}
+
+.terceiraparte {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-left: 22%;
+}
+
+.terceiraparte  span {
+    color: black;
+    font-size: 16px;
+    font-family: "Poppins", Arial, sans-serif;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    text-align: center;
+    padding-top: 5em;
+
+}
+
+.imagens {
+    margin-left: 22%;
+    flex-direction: row;
+    justify-content: center;
+    display: flex;
+    padding-top: 3em;
+}
+
+.imagem1 {
+    width: 220px;
+    height: 200px;
+    object-fit: cover;
+}
+
+#rodape {
+    margin-left: 22%;
+    width: 78%;
+    background-color: #242423;
+    font-size: 14px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 6em;
+    padding-top: 5em;
+    height: 560.13px;
+}
+
+
+#imagemrodapediv{
+    width: 300px;
+    height: 200px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+
+.imagemrodape {
+    width: 33%;
+    height: 50%;
+}
+
+
+.imagemrodape>img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.rodape2 {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.rodape2 div {
+    width: 30%;
+}
+
+.rodape2 h2 {
+    font-size: 16px;
+    color: white;
+    font-family: "Poppins", Arial, sans-serif;
+    text-align: start;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 40px;
+}
+
+#rodape3 {
+    width: 302.94px;
+    height: 329px;
+}
+
+#rodape4 {
+    width: 302.94px;
+    padding-left: 4em;
+    display: flex;
+    flex-direction: column;
+}
+
+#rodape4 a {
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 14px;
+    font-family: 'Montserrat', Arial, sans-serif;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 5px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    transition: color 0.3s;
+}
+
+#rodape4 span {
+    color: white;
+}
+
+#rodape5 {
+    width: 302.94px;
+    height: 329px;
+    padding-left: 4em;
+    display: flex;
+    flex-direction: column;
+}
+
+#rodape5 span {
+    color: white;
+    font-size: 14px;
+    font-family: 'Montserrat', Arial, sans-serif;
+}
+
+#rodape6 {
+    padding-left: 30vh;
+    font-size: 14px;
+    font-family: 'Montserrat', Arial, sans-serif;
+}
